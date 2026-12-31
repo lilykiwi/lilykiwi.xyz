@@ -156,6 +156,7 @@ scripts/systemd/        the daily timer for rebuild.sh
 scripts/gen-icons.cjs   regenerates src/components/icons.tsx from @primer/octicons
 scripts/gen-title.cjs   regenerates the title pictures in public/ and src/components/titleImage.json (see "The title")
 public/                 the generated title pictures
+  pocket/               a standalone budgeting app at /pocket/, installable on a phone (see its sw.js); entries stay in the visitor's browser
 src/
   content.config.ts     schemas for the blog, albums and about collections
   content/
